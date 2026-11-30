@@ -33,4 +33,6 @@ Pro e-shop s firemním oblečením napište vlastní modul `eshop.py` s výpočt
 
 ## Zkouška modulu
 
-Na konec souboru přidejte zkušební výpis, který proběhne **jen** při spuštění `python eshop.py`, ne při `import eshop`.
+Napište funkci `main() -> None`, která funkce modulu vyzkouší: zavolá je a výsledky vypíše. Co přesně vypíše, je na vás.
+
+Na konec souboru přidejte `main guard`, který zavolá `main()`. Zkouška tak proběhne **jen** při spuštění `python eshop.py`, ne při `import eshop`.

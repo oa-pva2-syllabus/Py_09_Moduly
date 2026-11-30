@@ -9,9 +9,14 @@ V souboru `hlavni.py` použijte své moduly z úkolů A–C.
 - `from obchod.doprava import cenaDopravy`
 - modul `logistika` importujte libovolným způsobem kromě `import *`
 
+## Struktura programu
+
+- Všechny výpisy patří do funkce `main() -> None`.
+- Na konci souboru je `main guard`, který zavolá `main()`. Při `import hlavni` se tak nic nevypíše.
+
 ## Výstup
 
-Program vypíše **přesně** těchto pět řádků. Všechny hodnoty spočítejte voláním funkcí z modulů, průměrnou cenu zaokrouhlete na 2 desetinná místa.
+Funkce `main()` vypíše **přesně** těchto pět řádků. Všechny hodnoty spočítejte voláním funkcí z modulů, průměrnou cenu zaokrouhlete na 2 desetinná místa.
 
 ```text
 Cena trička s DPH: 302.5 Kč
